@@ -1,0 +1,12 @@
+# Local data, caches and environment files
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/
+*_cache/
+*.zip
+*.pkl
+*.pt
+*.pth

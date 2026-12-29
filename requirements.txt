@@ -1,0 +1,10 @@
+# Read from the imports in parkinsons_leakage_benchmark.py (versions not pinned).
+# The Kaggle run that produced the clinical results used Python 3.13 and torch 2.11.0.
+numpy
+pandas
+scipy
+scikit-learn
+xgboost>=2.0
+torch
+joblib
+matplotlib

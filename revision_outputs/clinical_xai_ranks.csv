@@ -1,0 +1,306 @@
+features,method,feature,importance,rank
+A. All 32 features,SHAP (XGBoost),UPDRS,1.7836621332168578,1
+A. All 32 features,SHAP (XGBoost),FunctionalAssessment,1.242969422340393,2
+A. All 32 features,SHAP (XGBoost),Tremor,1.1708150482177735,3
+A. All 32 features,SHAP (XGBoost),Rigidity,0.7834448289871215,4
+A. All 32 features,SHAP (XGBoost),Bradykinesia,0.6941090440750122,5
+A. All 32 features,SHAP (XGBoost),MoCA,0.6551444792747497,6
+A. All 32 features,SHAP (XGBoost),PosturalInstability,0.5337259304523468,7
+A. All 32 features,SHAP (XGBoost),Age,0.4541861629486084,8
+A. All 32 features,SHAP (XGBoost),Depression,0.1464700996875763,9
+A. All 32 features,SHAP (XGBoost),CholesterolHDL,0.07717313408851624,10
+A. All 32 features,SHAP (XGBoost),DietQuality,0.0741654571890831,11
+A. All 32 features,SHAP (XGBoost),SleepQuality,0.06382913440465927,12
+A. All 32 features,SHAP (XGBoost),SleepDisorders,0.059576600566506384,13
+A. All 32 features,SHAP (XGBoost),CholesterolTriglycerides,0.05929070018231869,14
+A. All 32 features,SHAP (XGBoost),Diabetes,0.056521458625793455,15
+A. All 32 features,SHAP (XGBoost),TraumaticBrainInjury,0.05591632932424545,16
+A. All 32 features,SHAP (XGBoost),CholesterolTotal,0.050450126379728316,17
+A. All 32 features,SHAP (XGBoost),AlcoholConsumption,0.05041093051433563,18
+A. All 32 features,SHAP (XGBoost),BMI,0.04847306460142135,19
+A. All 32 features,SHAP (XGBoost),SystolicBP,0.03712685950100422,20
+A. All 32 features,SHAP (XGBoost),Hypertension,0.03679376367479563,21
+A. All 32 features,SHAP (XGBoost),CholesterolLDL,0.036343853920698166,22
+A. All 32 features,SHAP (XGBoost),PhysicalActivity,0.03451580062508583,23
+A. All 32 features,SHAP (XGBoost),DiastolicBP,0.024552266411483288,24
+A. All 32 features,SHAP (XGBoost),FamilyHistoryParkinsons,0.02363549773581326,25
+A. All 32 features,SHAP (XGBoost),Ethnicity,0.023442179011180998,26
+A. All 32 features,SHAP (XGBoost),Gender,0.012481530830264091,27
+A. All 32 features,SHAP (XGBoost),EducationLevel,0.012237628067377954,28
+A. All 32 features,SHAP (XGBoost),SpeechProblems,0.008831867654807866,29
+A. All 32 features,SHAP (XGBoost),Smoking,0.006540782726369798,30
+A. All 32 features,SHAP (XGBoost),Stroke,0.003987980913370848,31
+A. All 32 features,SHAP (XGBoost),Constipation,0.0017549454467371106,32
+A. All 32 features,Saliency (GCN),UPDRS,0.007930239792913199,1
+A. All 32 features,Saliency (GCN),Tremor,0.006451379172503948,2
+A. All 32 features,Saliency (GCN),FunctionalAssessment,0.005984378610737622,3
+A. All 32 features,Saliency (GCN),Rigidity,0.005478046820499003,4
+A. All 32 features,Saliency (GCN),Bradykinesia,0.004696165164932609,5
+A. All 32 features,Saliency (GCN),PosturalInstability,0.0043623674963600935,6
+A. All 32 features,Saliency (GCN),MoCA,0.0037530249427072705,7
+A. All 32 features,Saliency (GCN),Depression,0.0019367154251085593,8
+A. All 32 features,Saliency (GCN),Age,0.0019216515790321865,9
+A. All 32 features,Saliency (GCN),Hypertension,0.0012551975692622363,10
+A. All 32 features,Saliency (GCN),FamilyHistoryParkinsons,0.0010334701268584468,11
+A. All 32 features,Saliency (GCN),TraumaticBrainInjury,0.0009275102434912697,12
+A. All 32 features,Saliency (GCN),Diabetes,0.0008175325737101957,13
+A. All 32 features,Saliency (GCN),SystolicBP,0.0006749781138205435,14
+A. All 32 features,Saliency (GCN),BMI,0.000653033850612701,15
+A. All 32 features,Saliency (GCN),EducationLevel,0.0005831185198621825,16
+A. All 32 features,Saliency (GCN),AlcoholConsumption,0.0005742581743106712,17
+A. All 32 features,Saliency (GCN),DietQuality,0.0005724770105734933,18
+A. All 32 features,Saliency (GCN),SleepQuality,0.0005109696772706229,19
+A. All 32 features,Saliency (GCN),Gender,0.0004640701947209891,20
+A. All 32 features,Saliency (GCN),SpeechProblems,0.0004208331363042817,21
+A. All 32 features,Saliency (GCN),Smoking,0.0004099694517208263,22
+A. All 32 features,Saliency (GCN),Constipation,0.0003601833042466751,23
+A. All 32 features,Saliency (GCN),CholesterolTotal,0.0003273417156015057,24
+A. All 32 features,Saliency (GCN),Stroke,0.0003122023764444748,25
+A. All 32 features,Saliency (GCN),CholesterolTriglycerides,0.000295731715450529,26
+A. All 32 features,Saliency (GCN),CholesterolLDL,0.00029467318890965546,27
+A. All 32 features,Saliency (GCN),CholesterolHDL,0.0002575030860316474,28
+A. All 32 features,Saliency (GCN),SleepDisorders,0.00023269302779226563,29
+A. All 32 features,Saliency (GCN),DiastolicBP,0.00021515283038752385,30
+A. All 32 features,Saliency (GCN),Ethnicity,0.00021115294133778662,31
+A. All 32 features,Saliency (GCN),PhysicalActivity,0.00013953464062069543,32
+A. All 32 features,Saliency (MLP),UPDRS,0.17649612188339234,1
+A. All 32 features,Saliency (MLP),Tremor,0.13109000742435456,2
+A. All 32 features,Saliency (MLP),FunctionalAssessment,0.1164723789691925,3
+A. All 32 features,Saliency (MLP),Rigidity,0.10206424117088318,4
+A. All 32 features,Saliency (MLP),Bradykinesia,0.0992242357134819,5
+A. All 32 features,Saliency (MLP),PosturalInstability,0.0837324744462967,6
+A. All 32 features,Saliency (MLP),MoCA,0.07088594332337379,7
+A. All 32 features,Saliency (MLP),Age,0.03193240910768509,8
+A. All 32 features,Saliency (MLP),Depression,0.027419272065162658,9
+A. All 32 features,Saliency (MLP),SleepDisorders,0.021176617108285428,10
+A. All 32 features,Saliency (MLP),SystolicBP,0.017274727448821067,11
+A. All 32 features,Saliency (MLP),Diabetes,0.01634869072586298,12
+A. All 32 features,Saliency (MLP),TraumaticBrainInjury,0.015862743705511093,13
+A. All 32 features,Saliency (MLP),Stroke,0.014531018175184728,14
+A. All 32 features,Saliency (MLP),Gender,0.013793529309332371,15
+A. All 32 features,Saliency (MLP),AlcoholConsumption,0.013744745366275311,16
+A. All 32 features,Saliency (MLP),SleepQuality,0.0135881756991148,17
+A. All 32 features,Saliency (MLP),BMI,0.013293326273560524,18
+A. All 32 features,Saliency (MLP),Ethnicity,0.012716076634824276,19
+A. All 32 features,Saliency (MLP),CholesterolTotal,0.012701087072491646,20
+A. All 32 features,Saliency (MLP),Smoking,0.01184856403619051,21
+A. All 32 features,Saliency (MLP),DietQuality,0.011614377312362194,22
+A. All 32 features,Saliency (MLP),DiastolicBP,0.011611449904739857,23
+A. All 32 features,Saliency (MLP),PhysicalActivity,0.011345098596066236,24
+A. All 32 features,Saliency (MLP),FamilyHistoryParkinsons,0.011203371305018663,25
+A. All 32 features,Saliency (MLP),SpeechProblems,0.011008760780096055,26
+A. All 32 features,Saliency (MLP),CholesterolLDL,0.010637897793203592,27
+A. All 32 features,Saliency (MLP),Hypertension,0.010503731705248355,28
+A. All 32 features,Saliency (MLP),CholesterolHDL,0.01032412713393569,29
+A. All 32 features,Saliency (MLP),Constipation,0.010041187722235919,30
+A. All 32 features,Saliency (MLP),CholesterolTriglycerides,0.010024843737483025,31
+A. All 32 features,Saliency (MLP),EducationLevel,0.009321019556373357,32
+A. All 32 features,Saliency incl. neighbours (GCN),UPDRS,0.5399411725997925,1
+A. All 32 features,Saliency incl. neighbours (GCN),Tremor,0.39142935574054716,2
+A. All 32 features,Saliency incl. neighbours (GCN),FunctionalAssessment,0.3743414306640625,3
+A. All 32 features,Saliency incl. neighbours (GCN),Rigidity,0.31974065601825713,4
+A. All 32 features,Saliency incl. neighbours (GCN),Bradykinesia,0.2719772756099701,5
+A. All 32 features,Saliency incl. neighbours (GCN),PosturalInstability,0.25621994972229006,6
+A. All 32 features,Saliency incl. neighbours (GCN),MoCA,0.19985002756118775,7
+A. All 32 features,Saliency incl. neighbours (GCN),Depression,0.1144443392753601,8
+A. All 32 features,Saliency incl. neighbours (GCN),Age,0.10356303125619888,9
+A. All 32 features,Saliency incl. neighbours (GCN),Hypertension,0.08753864064812661,10
+A. All 32 features,Saliency incl. neighbours (GCN),FamilyHistoryParkinsons,0.07340948380529881,11
+A. All 32 features,Saliency incl. neighbours (GCN),SystolicBP,0.06264036521315575,12
+A. All 32 features,Saliency incl. neighbours (GCN),Diabetes,0.04956457272171974,13
+A. All 32 features,Saliency incl. neighbours (GCN),TraumaticBrainInjury,0.048247359544038776,14
+A. All 32 features,Saliency incl. neighbours (GCN),EducationLevel,0.04390827475115657,15
+A. All 32 features,Saliency incl. neighbours (GCN),SpeechProblems,0.04386743112932891,16
+A. All 32 features,Saliency incl. neighbours (GCN),CholesterolTotal,0.039256801409646866,17
+A. All 32 features,Saliency incl. neighbours (GCN),DietQuality,0.03622948668897152,18
+A. All 32 features,Saliency incl. neighbours (GCN),BMI,0.03135687360540032,19
+A. All 32 features,Saliency incl. neighbours (GCN),SleepQuality,0.02696664322167635,20
+A. All 32 features,Saliency incl. neighbours (GCN),Smoking,0.02658448601141572,21
+A. All 32 features,Saliency incl. neighbours (GCN),Gender,0.026265136608853937,22
+A. All 32 features,Saliency incl. neighbours (GCN),AlcoholConsumption,0.023430304862558843,23
+A. All 32 features,Saliency incl. neighbours (GCN),CholesterolTriglycerides,0.022387290610931813,24
+A. All 32 features,Saliency incl. neighbours (GCN),CholesterolLDL,0.022060840548947455,25
+A. All 32 features,Saliency incl. neighbours (GCN),DiastolicBP,0.02174080641474575,26
+A. All 32 features,Saliency incl. neighbours (GCN),Constipation,0.020351965754525737,27
+A. All 32 features,Saliency incl. neighbours (GCN),Ethnicity,0.019996630949899553,28
+A. All 32 features,Saliency incl. neighbours (GCN),SleepDisorders,0.018891689940355717,29
+A. All 32 features,Saliency incl. neighbours (GCN),Stroke,0.018825473580509424,30
+A. All 32 features,Saliency incl. neighbours (GCN),CholesterolHDL,0.017947144458303227,31
+A. All 32 features,Saliency incl. neighbours (GCN),PhysicalActivity,0.015509099331684411,32
+A. All 32 features,Saliency incl. neighbours (MLP),UPDRS,0.17649612247943877,1
+A. All 32 features,Saliency incl. neighbours (MLP),Tremor,0.13109000474214555,2
+A. All 32 features,Saliency incl. neighbours (MLP),FunctionalAssessment,0.11647237867116927,3
+A. All 32 features,Saliency incl. neighbours (MLP),Rigidity,0.10206424474716186,4
+A. All 32 features,Saliency incl. neighbours (MLP),Bradykinesia,0.09922423481941223,5
+A. All 32 features,Saliency incl. neighbours (MLP),PosturalInstability,0.08373247295618057,6
+A. All 32 features,Saliency incl. neighbours (MLP),MoCA,0.07088594317436218,7
+A. All 32 features,Saliency incl. neighbours (MLP),Age,0.03193240866065025,8
+A. All 32 features,Saliency incl. neighbours (MLP),Depression,0.027419271618127822,9
+A. All 32 features,Saliency incl. neighbours (MLP),SleepDisorders,0.021176617071032525,10
+A. All 32 features,Saliency incl. neighbours (MLP),SystolicBP,0.01727472711354494,11
+A. All 32 features,Saliency incl. neighbours (MLP),Diabetes,0.016348690688610078,12
+A. All 32 features,Saliency incl. neighbours (MLP),TraumaticBrainInjury,0.015862743481993676,13
+A. All 32 features,Saliency incl. neighbours (MLP),Stroke,0.014531018324196338,14
+A. All 32 features,Saliency incl. neighbours (MLP),Gender,0.013793529234826565,15
+A. All 32 features,Saliency incl. neighbours (MLP),AlcoholConsumption,0.013744745068252087,16
+A. All 32 features,Saliency incl. neighbours (MLP),SleepQuality,0.0135881756991148,17
+A. All 32 features,Saliency incl. neighbours (MLP),BMI,0.013293326385319233,18
+A. All 32 features,Saliency incl. neighbours (MLP),Ethnicity,0.012716076858341694,19
+A. All 32 features,Saliency incl. neighbours (MLP),CholesterolTotal,0.012701087407767772,20
+A. All 32 features,Saliency incl. neighbours (MLP),Smoking,0.011848563980311155,21
+A. All 32 features,Saliency incl. neighbours (MLP),DietQuality,0.011614377070218325,22
+A. All 32 features,Saliency incl. neighbours (MLP),DiastolicBP,0.011611449718475341,23
+A. All 32 features,Saliency incl. neighbours (MLP),PhysicalActivity,0.011345098856836558,24
+A. All 32 features,Saliency incl. neighbours (MLP),FamilyHistoryParkinsons,0.011203371584415436,25
+A. All 32 features,Saliency incl. neighbours (MLP),SpeechProblems,0.011008760705590249,26
+A. All 32 features,Saliency incl. neighbours (MLP),CholesterolLDL,0.01063789775595069,27
+A. All 32 features,Saliency incl. neighbours (MLP),Hypertension,0.010503731686621904,28
+A. All 32 features,Saliency incl. neighbours (MLP),CholesterolHDL,0.010324127115309239,29
+A. All 32 features,Saliency incl. neighbours (MLP),Constipation,0.010041188076138496,30
+A. All 32 features,Saliency incl. neighbours (MLP),CholesterolTriglycerides,0.010024843867868186,31
+A. All 32 features,Saliency incl. neighbours (MLP),EducationLevel,0.009321019500494004,32
+B. Without scores (29),SHAP (XGBoost),Tremor,0.5473919630050659,1
+B. Without scores (29),SHAP (XGBoost),Rigidity,0.3243337321281433,2
+B. Without scores (29),SHAP (XGBoost),Bradykinesia,0.29070451617240906,3
+B. Without scores (29),SHAP (XGBoost),PosturalInstability,0.1912608414888382,4
+B. Without scores (29),SHAP (XGBoost),Age,0.1366346472501755,5
+B. Without scores (29),SHAP (XGBoost),BMI,0.06622583225369454,6
+B. Without scores (29),SHAP (XGBoost),SleepQuality,0.06528084643185139,7
+B. Without scores (29),SHAP (XGBoost),Depression,0.06340226352214813,8
+B. Without scores (29),SHAP (XGBoost),Diabetes,0.04907582096755505,9
+B. Without scores (29),SHAP (XGBoost),DietQuality,0.04906073860824108,10
+B. Without scores (29),SHAP (XGBoost),AlcoholConsumption,0.0405169927328825,11
+B. Without scores (29),SHAP (XGBoost),CholesterolTriglycerides,0.03993661627173424,12
+B. Without scores (29),SHAP (XGBoost),CholesterolHDL,0.03516286134719849,13
+B. Without scores (29),SHAP (XGBoost),CholesterolLDL,0.03425487287342548,14
+B. Without scores (29),SHAP (XGBoost),DiastolicBP,0.03218131028115749,15
+B. Without scores (29),SHAP (XGBoost),CholesterolTotal,0.028068636879324912,16
+B. Without scores (29),SHAP (XGBoost),SystolicBP,0.02510313045233488,17
+B. Without scores (29),SHAP (XGBoost),PhysicalActivity,0.023058694042265414,18
+B. Without scores (29),SHAP (XGBoost),SleepDisorders,0.01367274159565568,19
+B. Without scores (29),SHAP (XGBoost),Ethnicity,0.011905634263530373,20
+B. Without scores (29),SHAP (XGBoost),EducationLevel,0.008706077688839287,21
+B. Without scores (29),SHAP (XGBoost),FamilyHistoryParkinsons,0.0072522828273940835,22
+B. Without scores (29),SHAP (XGBoost),Hypertension,0.006963992947712541,23
+B. Without scores (29),SHAP (XGBoost),Gender,0.006003650638740509,24
+B. Without scores (29),SHAP (XGBoost),SpeechProblems,0.005740646333433688,25
+B. Without scores (29),SHAP (XGBoost),TraumaticBrainInjury,0.0037190439738333226,26
+B. Without scores (29),SHAP (XGBoost),Stroke,0.0026906438870355487,27
+B. Without scores (29),SHAP (XGBoost),Constipation,0.002000091974623501,28
+B. Without scores (29),SHAP (XGBoost),Smoking,0.0012668070802465082,29
+B. Without scores (29),Saliency (GCN),Tremor,0.008458855217322708,1
+B. Without scores (29),Saliency (GCN),Rigidity,0.00670938927331008,2
+B. Without scores (29),Saliency (GCN),Bradykinesia,0.005871706904144958,3
+B. Without scores (29),Saliency (GCN),PosturalInstability,0.004950519556878134,4
+B. Without scores (29),Saliency (GCN),Depression,0.0028498802700778468,5
+B. Without scores (29),Saliency (GCN),Age,0.002733540163026191,6
+B. Without scores (29),Saliency (GCN),Diabetes,0.002084536360925995,7
+B. Without scores (29),Saliency (GCN),BMI,0.0016383504946134054,8
+B. Without scores (29),Saliency (GCN),SleepQuality,0.0014406964863883332,9
+B. Without scores (29),Saliency (GCN),AlcoholConsumption,0.001205841239716392,10
+B. Without scores (29),Saliency (GCN),TraumaticBrainInjury,0.001189427390054334,11
+B. Without scores (29),Saliency (GCN),Hypertension,0.0009132463455898687,12
+B. Without scores (29),Saliency (GCN),DiastolicBP,0.0008013720755116083,13
+B. Without scores (29),Saliency (GCN),Smoking,0.0007860139285912738,14
+B. Without scores (29),Saliency (GCN),SystolicBP,0.0007479293888900429,15
+B. Without scores (29),Saliency (GCN),FamilyHistoryParkinsons,0.0006426740190363489,16
+B. Without scores (29),Saliency (GCN),CholesterolTotal,0.0006302126418449915,17
+B. Without scores (29),Saliency (GCN),DietQuality,0.00060513142569107,18
+B. Without scores (29),Saliency (GCN),Constipation,0.0005607816232077312,19
+B. Without scores (29),Saliency (GCN),CholesterolTriglycerides,0.0005571666072501102,20
+B. Without scores (29),Saliency (GCN),Stroke,0.0005488693625375163,21
+B. Without scores (29),Saliency (GCN),Gender,0.00048581458104308696,22
+B. Without scores (29),Saliency (GCN),CholesterolLDL,0.00045224235833302373,23
+B. Without scores (29),Saliency (GCN),CholesterolHDL,0.0004421076767721388,24
+B. Without scores (29),Saliency (GCN),SpeechProblems,0.000399613403424155,25
+B. Without scores (29),Saliency (GCN),Ethnicity,0.00034054294425004626,26
+B. Without scores (29),Saliency (GCN),SleepDisorders,0.0003286913356714649,27
+B. Without scores (29),Saliency (GCN),PhysicalActivity,0.00029646598872204774,28
+B. Without scores (29),Saliency (GCN),EducationLevel,0.0002552904339063389,29
+B. Without scores (29),Saliency (MLP),Tremor,0.11471395611763001,1
+B. Without scores (29),Saliency (MLP),Rigidity,0.08551662653684616,2
+B. Without scores (29),Saliency (MLP),Bradykinesia,0.0839845260977745,3
+B. Without scores (29),Saliency (MLP),PosturalInstability,0.06865236043930054,4
+B. Without scores (29),Saliency (MLP),Depression,0.028803518787026406,5
+B. Without scores (29),Saliency (MLP),Age,0.027157917618751526,6
+B. Without scores (29),Saliency (MLP),SleepQuality,0.023299499675631524,7
+B. Without scores (29),Saliency (MLP),Diabetes,0.022408077642321587,8
+B. Without scores (29),Saliency (MLP),BMI,0.02188063506036997,9
+B. Without scores (29),Saliency (MLP),SleepDisorders,0.01712570372968912,10
+B. Without scores (29),Saliency (MLP),DiastolicBP,0.016312103979289533,11
+B. Without scores (29),Saliency (MLP),AlcoholConsumption,0.015863888785243033,12
+B. Without scores (29),Saliency (MLP),Ethnicity,0.014726249203085899,13
+B. Without scores (29),Saliency (MLP),SystolicBP,0.014637028463184834,14
+B. Without scores (29),Saliency (MLP),TraumaticBrainInjury,0.014148379787802695,15
+B. Without scores (29),Saliency (MLP),Constipation,0.013953042291104794,16
+B. Without scores (29),Saliency (MLP),CholesterolTriglycerides,0.013344099409878254,17
+B. Without scores (29),Saliency (MLP),Hypertension,0.012981480546295643,18
+B. Without scores (29),Saliency (MLP),Stroke,0.012962828166782856,19
+B. Without scores (29),Saliency (MLP),SpeechProblems,0.012572400085628033,20
+B. Without scores (29),Saliency (MLP),CholesterolHDL,0.012534283101558685,21
+B. Without scores (29),Saliency (MLP),DietQuality,0.012299473136663438,22
+B. Without scores (29),Saliency (MLP),Gender,0.012284259423613548,23
+B. Without scores (29),Saliency (MLP),FamilyHistoryParkinsons,0.012087864205241203,24
+B. Without scores (29),Saliency (MLP),CholesterolLDL,0.01130115369334817,25
+B. Without scores (29),Saliency (MLP),CholesterolTotal,0.010931177102029323,26
+B. Without scores (29),Saliency (MLP),PhysicalActivity,0.009976806193590164,27
+B. Without scores (29),Saliency (MLP),Smoking,0.009702321644872426,28
+B. Without scores (29),Saliency (MLP),EducationLevel,0.009680938776582479,29
+B. Without scores (29),Saliency incl. neighbours (GCN),Tremor,0.255559995174408,1
+B. Without scores (29),Saliency incl. neighbours (GCN),Rigidity,0.20172065377235412,2
+B. Without scores (29),Saliency incl. neighbours (GCN),Bradykinesia,0.17571743249893187,3
+B. Without scores (29),Saliency incl. neighbours (GCN),PosturalInstability,0.14600550323724748,4
+B. Without scores (29),Saliency incl. neighbours (GCN),Depression,0.08654882580041885,5
+B. Without scores (29),Saliency incl. neighbours (GCN),Age,0.08287550270557403,6
+B. Without scores (29),Saliency incl. neighbours (GCN),Diabetes,0.06589721620082856,7
+B. Without scores (29),Saliency incl. neighbours (GCN),BMI,0.04844520002603531,8
+B. Without scores (29),Saliency incl. neighbours (GCN),SleepQuality,0.04425332829356193,9
+B. Without scores (29),Saliency incl. neighbours (GCN),AlcoholConsumption,0.03579184629023075,10
+B. Without scores (29),Saliency incl. neighbours (GCN),TraumaticBrainInjury,0.03461267970502377,11
+B. Without scores (29),Saliency incl. neighbours (GCN),Hypertension,0.027274706177413465,12
+B. Without scores (29),Saliency incl. neighbours (GCN),DiastolicBP,0.025572326937690376,13
+B. Without scores (29),Saliency incl. neighbours (GCN),Smoking,0.02427129603922367,14
+B. Without scores (29),Saliency incl. neighbours (GCN),SystolicBP,0.02318219704553485,15
+B. Without scores (29),Saliency incl. neighbours (GCN),FamilyHistoryParkinsons,0.022453873213380576,16
+B. Without scores (29),Saliency incl. neighbours (GCN),CholesterolTotal,0.02236568808555603,17
+B. Without scores (29),Saliency incl. neighbours (GCN),DietQuality,0.01984695806633681,18
+B. Without scores (29),Saliency incl. neighbours (GCN),Constipation,0.017943354961462318,19
+B. Without scores (29),Saliency incl. neighbours (GCN),CholesterolTriglycerides,0.01753631614439655,20
+B. Without scores (29),Saliency incl. neighbours (GCN),Stroke,0.017489427477121355,21
+B. Without scores (29),Saliency incl. neighbours (GCN),SpeechProblems,0.01745795363560319,22
+B. Without scores (29),Saliency incl. neighbours (GCN),Gender,0.01433623859891668,23
+B. Without scores (29),Saliency incl. neighbours (GCN),CholesterolHDL,0.01429731238167733,24
+B. Without scores (29),Saliency incl. neighbours (GCN),CholesterolLDL,0.013288934403099119,25
+B. Without scores (29),Saliency incl. neighbours (GCN),SleepDisorders,0.013044296201551333,26
+B. Without scores (29),Saliency incl. neighbours (GCN),Ethnicity,0.011325745254289359,27
+B. Without scores (29),Saliency incl. neighbours (GCN),PhysicalActivity,0.009385380734456703,28
+B. Without scores (29),Saliency incl. neighbours (GCN),EducationLevel,0.008409936621319503,29
+B. Without scores (29),Saliency incl. neighbours (MLP),Tremor,0.11471395999193192,1
+B. Without scores (29),Saliency incl. neighbours (MLP),Rigidity,0.08551662772893906,2
+B. Without scores (29),Saliency incl. neighbours (MLP),Bradykinesia,0.0839845249056816,3
+B. Without scores (29),Saliency incl. neighbours (MLP),PosturalInstability,0.06865236014127732,4
+B. Without scores (29),Saliency incl. neighbours (MLP),Depression,0.028803518936038018,5
+B. Without scores (29),Saliency incl. neighbours (MLP),Age,0.027157918140292166,6
+B. Without scores (29),Saliency incl. neighbours (MLP),SleepQuality,0.023299499452114104,7
+B. Without scores (29),Saliency incl. neighbours (MLP),Diabetes,0.02240807726979256,8
+B. Without scores (29),Saliency incl. neighbours (MLP),BMI,0.021880635283887385,9
+B. Without scores (29),Saliency incl. neighbours (MLP),SleepDisorders,0.0171257034689188,10
+B. Without scores (29),Saliency incl. neighbours (MLP),DiastolicBP,0.016312104165554047,11
+B. Without scores (29),Saliency incl. neighbours (MLP),AlcoholConsumption,0.01586388874799013,12
+B. Without scores (29),Saliency incl. neighbours (MLP),Ethnicity,0.014726248905062675,13
+B. Without scores (29),Saliency incl. neighbours (MLP),SystolicBP,0.014637028500437736,14
+B. Without scores (29),Saliency incl. neighbours (MLP),TraumaticBrainInjury,0.014148379638791085,15
+B. Without scores (29),Saliency incl. neighbours (MLP),Constipation,0.013953042216598988,16
+B. Without scores (29),Saliency incl. neighbours (MLP),CholesterolTriglycerides,0.013344099298119545,17
+B. Without scores (29),Saliency incl. neighbours (MLP),Hypertension,0.012981480658054352,18
+B. Without scores (29),Saliency incl. neighbours (MLP),Stroke,0.012962828651070594,19
+B. Without scores (29),Saliency incl. neighbours (MLP),SpeechProblems,0.012572399936616421,20
+B. Without scores (29),Saliency incl. neighbours (MLP),CholesterolHDL,0.0125342832878232,21
+B. Without scores (29),Saliency incl. neighbours (MLP),DietQuality,0.012299472987651825,22
+B. Without scores (29),Saliency incl. neighbours (MLP),Gender,0.012284259386360645,23
+B. Without scores (29),Saliency incl. neighbours (MLP),FamilyHistoryParkinsons,0.012087864112108946,24
+B. Without scores (29),Saliency incl. neighbours (MLP),CholesterolLDL,0.011301153805106878,25
+B. Without scores (29),Saliency incl. neighbours (MLP),CholesterolTotal,0.010931177213788033,26
+B. Without scores (29),Saliency incl. neighbours (MLP),PhysicalActivity,0.009976805616170169,27
+B. Without scores (29),Saliency incl. neighbours (MLP),Smoking,0.009702321887016297,28
+B. Without scores (29),Saliency incl. neighbours (MLP),EducationLevel,0.009680938515812159,29
